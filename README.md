@@ -1,6 +1,6 @@
 # Voxel J2ME / Symbian
 
-Hey! This is a standalone 3D voxel game I'm building for old-school Java and Symbian mobile phones. It's heavily inspired by classic Minecraft, but rewritten from scratch to actually run smoothly on vintage hardware.
+Hey! This is a standalone 3D voxel game I'm building for old-school Java and Symbian mobile phones. It's heavily inspired by classic Minecraft, but rewritten from scratch to actually run smoothly on older hardware.
 
 ## 📱 Will it run on my phone?
 * **Recommended:** **Nokia N73** or anything better than that.
