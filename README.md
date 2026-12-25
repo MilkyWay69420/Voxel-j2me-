@@ -1,6 +1,7 @@
-```# Voxel
+# Voxel
 
-yo! Voxel is a game I'm building for old Java and Symbian mobile phones. It's heavily inspired by Minecraft.. actually, it might as well be, but rewritten from scratch to actually run on older hardware.
+yo! Voxel is a game I'm building for old Java and Symbian mobile phones. 
+It's heavily inspired by Minecraft.. actually, it might as well be, but rewritten from scratch to actually run on older hardware.
 
 **About**
 
@@ -31,4 +32,3 @@ Oh and if source code isnt there yet, ill get to it asap
 Got any more questions? DM me on discord: daicewizard
 ---
 *Quick legal note: Just a fan project! Not official, and not connected to Mojang or Microsoft. This project is pureley non-profit.*
-```
